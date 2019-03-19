@@ -1,1 +1,1 @@
-Welcome to the django-stuff wiki!
+[Como sincronizar o seu Fork com o repo principal](https://github.com/rg3915/django-stuff/wiki/Como-sincronizar-o-seu-Fork-com-o-repo-principal)
